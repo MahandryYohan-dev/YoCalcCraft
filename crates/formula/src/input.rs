@@ -143,6 +143,7 @@ impl FormulaLocale {
             Self::En => ("TRUE", "FALSE"),
             Self::Es => ("VERDADERO", "FALSO"),
             Self::Pl => ("PRAWDA", "FAŁSZ"),
+            Self::Fr => ("VRAI", "FAUX"),
         }
     }
     pub fn list_separator(self) -> char {
